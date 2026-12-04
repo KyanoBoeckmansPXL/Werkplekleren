@@ -1,1 +1,1 @@
-this is a repository for school
+Dit is mijn repository voor mijn Portfolio website

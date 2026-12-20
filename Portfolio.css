@@ -18,3 +18,37 @@ H1 {
     text-align: center;
     color: white;
 }
+
+.nav {
+    display: flex;
+    list-style-type: none;
+    justify-content: right;
+}
+
+.nav-item {
+    padding: 14px;
+}
+
+a:link {
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+a:visited {
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+a:hover {
+    color: purple;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+a:active {
+    color: white;
+    background-color: transparent;
+    text-decoration: underline;
+}

@@ -8,5 +8,13 @@ body {
 }
 
 .Intro {
-    font-size: 20px
+    font-size: 20px;
+    text-align: center;
+    color: white;
+}
+
+H1 {
+    font-size: 50px;
+    text-align: center;
+    color: white;
 }
